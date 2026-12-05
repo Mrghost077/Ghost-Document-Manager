@@ -97,3 +97,14 @@ IMAGE_TOOLS = [
         "icon": "crop_image"
     }
 ]
+
+ALL_TOOLS = PDF_TOOLS + IMAGE_TOOLS
+
+TOOL_INDEX = {
+    tool["id"]: tool
+    for tool in ALL_TOOLS
+}
+
+
+def get_tool_by_id(tool_id):
+    return TOOL_INDEX.get(tool_id)

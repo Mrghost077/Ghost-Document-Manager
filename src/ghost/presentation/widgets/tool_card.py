@@ -104,7 +104,7 @@ class ToolCard(QFrame):
         description_label = QLabel(description)
         description_label.setSizePolicy(
             QSizePolicy.Policy.Preferred,
-            QSizePolicy.Policy.Fixed
+            QSizePolicy.Policy.Minimum
         )
         description_label.setStyleSheet(f"""
             color: {colors.TEXT_SECONDARY};
